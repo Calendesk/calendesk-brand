@@ -1,0 +1,42 @@
+/* Calendesk brand color tokens. See brand-guidelines.md for usage rules. */
+:root {
+  /* brand core */
+  --cd-purple: #7F0CCD;
+  --cd-teal: #0B99B8;
+  --cd-blue: #3B6BE7;
+  --cd-magenta: #cc0fb9;
+  --cd-gradient-spectrum: radial-gradient(circle, #cc0fb9, #7d0fcc 30%, #3b5dc0 69%, #0f92b8);
+  --cd-gradient-headline: linear-gradient(92deg, #7d0fcc, #3b5dc0);
+  --cd-gradient-symbol: linear-gradient(135deg, #00A5B6, #8900CE);
+
+  /* marketing */
+  --cd-ink: #24244f;
+  --cd-ink-muted: #545479;
+  --cd-cta-blue: #3b5dc0;
+  --cd-cta-blue-hover: #2b448c;
+  --cd-border: #dde3f4;
+  --cd-bg-light: #f9fafc;
+  --cd-bg-tint: #ebeff9;
+  --cd-rating-gold: #ff9d28;
+
+  /* product UI */
+  --cd-text: #263238;
+  --cd-error: #E52121;
+  --cd-warning: #ffb706;
+  --cd-success: #1ED91D;
+  --cd-success-tint: #DCFFDB;
+  --cd-outline: #E6E8EC;
+  --cd-page-bg: #F1F6FA;
+
+  /* status pairs: pastel background + deep same-hue text */
+  --cd-status-approved-text: #2ECC71;
+  --cd-status-approved-bg: #DCFFDB;
+  --cd-status-payment-text: #8B5000;
+  --cd-status-payment-bg: #FFF5DB;
+  --cd-status-cancelled-text: #E52121;
+  --cd-status-cancelled-bg: #F8C8C8;
+  --cd-status-done-text: #3B6BE7;
+  --cd-status-done-bg: #E0F4FF;
+  --cd-status-blocked-text: #D688E2;
+  --cd-status-blocked-bg: #F4E3FF;
+}

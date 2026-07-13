@@ -1,0 +1,53 @@
+{
+  "$description": "Calendesk brand color tokens. See brand-guidelines.md for usage rules.",
+  "brand": {
+    "purple": "#7F0CCD",
+    "teal": "#0B99B8",
+    "blue": "#3B6BE7",
+    "magenta": "#cc0fb9",
+    "symbolGradient": { "from": "#00A5B6", "to": "#8900CE" },
+    "spectrum": ["#cc0fb9", "#7d0fcc", "#3b5dc0", "#0f92b8"]
+  },
+  "marketing": {
+    "ink": "#24244f",
+    "inkMuted": "#545479",
+    "ctaBlue": "#3b5dc0",
+    "ctaBlueHover": "#2b448c",
+    "ctaMagenta": "#cc0fb9",
+    "ctaMagentaHover": "#b20da2",
+    "border": "#dde3f4",
+    "bgLight": "#f9fafc",
+    "bgTint": "#ebeff9",
+    "ratingGold": "#ff9d28"
+  },
+  "product": {
+    "primary": "#7F0CCD",
+    "secondary": "#0B99B8",
+    "link": "#3B6BE7",
+    "text": "#263238",
+    "error": "#E52121",
+    "warning": "#ffb706",
+    "success": "#1ED91D",
+    "successTint": "#DCFFDB",
+    "rowHover": "#F4E3FF",
+    "pageBg": "#F1F6FA",
+    "outline": "#E6E8EC"
+  },
+  "mobile": {
+    "primary": "#9F4FDD",
+    "secondary": "#4FBBD6",
+    "toolbar": "#333741",
+    "success": "#4ADB4A",
+    "error": "#E85A5A",
+    "info": "#66A3FF",
+    "outline": "#E2E2E2"
+  },
+  "statusPairs": {
+    "approved": { "text": "#2ECC71", "background": "#DCFFDB" },
+    "awaitingPayment": { "text": "#8B5000", "background": "#FFF5DB" },
+    "cancelled": { "text": "#E52121", "background": "#F8C8C8" },
+    "done": { "text": "#3B6BE7", "background": "#E0F4FF" },
+    "blocked": { "text": "#D688E2", "background": "#F4E3FF" }
+  },
+  "illustration": ["#7F0CCD", "#484EC3", "#0B99B8", "#8ED8EA", "#FFB496", "#D8EFFF", "#FFB0B0", "#D6AEF2", "#7BD1F2"]
+}
