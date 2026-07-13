@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendesk customer website - working example (default preset)</title>
+<style>
+  /* The six themable tokens every tenant site is built from.
+     This example uses preset 1 (the default). Swap these six values
+     to re-theme the whole page - that is exactly how tenant sites work. */
+  :root{
+    --wb-primary:#1687A7;
+    --wb-bg:#FFFFFF;
+    --wb-text:#184C5C;
+    --wb-bg-2:#D3E0EA;
+    --wb-text-2:#184C5C;
+    --wb-input-border:#646464;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--wb-bg);color:var(--wb-text);
+    font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6}
+
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 5%;max-width:72rem;margin:0 auto}
+  .tenant-logo{font-size:1.25rem;font-weight:700;color:var(--wb-text)}
+  nav a{color:var(--wb-text);text-decoration:none;margin-left:24px;font-size:.95rem}
+  nav a.cta{color:var(--wb-primary);font-weight:500}
+
+  .hero{background:var(--wb-bg-2);color:var(--wb-text-2);text-align:center;padding:5rem 5%}
+  .hero h1{font-size:clamp(2rem,5vw,3rem);font-weight:700;margin:0 0 .75rem}
+  .hero p{max-width:52ch;margin:0 auto 1.75rem}
+  .btn{display:inline-block;background:var(--wb-primary);color:#fff;border:none;border-radius:8px;padding:.9rem 2.2rem;font-size:1.05rem;font-weight:500;cursor:pointer;text-decoration:none}
+
+  .services{max-width:72rem;margin:0 auto;padding:4rem 5%}
+  .services h2{font-size:1.75rem;font-weight:700;margin:0 0 1.5rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+  .service{background:var(--wb-bg);border:1px solid var(--wb-bg-2);border-radius:8px;padding:1.5rem}
+  .service h3{margin:0 0 .25rem;font-size:1.1rem}
+  .service .meta{color:var(--wb-text);opacity:.7;font-size:.9rem;margin:0 0 1rem}
+  .service .btn{padding:.6rem 1.4rem;font-size:.95rem}
+
+  .note{max-width:72rem;margin:0 auto;padding:0 5% 4rem;font-size:.85rem;opacity:.7}
+</style>
+</head>
+<body>
+  <header>
+    <span class="tenant-logo">Your Studio</span>
+    <nav>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#" class="cta">Book now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Book your visit online</h1>
+    <p>The customer's brand carries the page: their name in the header, their photos, their colors through the six theme tokens. Calendesk branding stays out.</p>
+    <a class="btn" href="#">Book an appointment</a>
+  </section>
+
+  <section class="services">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="service">
+        <h3>Consultation</h3>
+        <p class="meta">50 min</p>
+        <a class="btn" href="#">Book</a>
+      </div>
+      <div class="service">
+        <h3>First visit</h3>
+        <p class="meta">60 min</p>
+        <a class="btn" href="#">Book</a>
+      </div>
+      <div class="service">
+        <h3>Online meeting</h3>
+        <p class="meta">30 min · video call</p>
+        <a class="btn" href="#">Book</a>
+      </div>
+    </div>
+  </section>
+
+  <p class="note">This page uses preset 1 of 12 (see guidelines/customer-websites.md). Re-theme it by changing the six --wb-* tokens at the top of the stylesheet. Typography is always Roboto. One primary-colored booking CTA per view.</p>
+</body>
+</html>

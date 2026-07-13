@@ -6,11 +6,12 @@ Use this kit when you design, write, or build anything that carries the Calendes
 
 ## What's here
 
-- [`brand-guidelines.md`](brand-guidelines.md) - the full guide: logo rules, color, typography, components, the hero pattern, imagery, voice and tone
+- [`brand-guidelines.md`](brand-guidelines.md) - the core brand: logo rules, color, typography, imagery, voice and tone
+- [`guidelines/`](guidelines/) - one guide per surface: [product page](guidelines/product-page.md), [admin panel](guidelines/admin-panel.md), [mobile app](guidelines/mobile-app.md), [customer websites](guidelines/customer-websites.md)
+- [`examples/`](examples/) - self-contained working HTML mocks of each surface: [product page](examples/product-page.html) (hero, buttons, feature grid), [admin panel](examples/admin-panel.html) (drawer, table, calendar), [mobile app](examples/mobile-app.html) (phone frame, event tiles), [customer website](examples/customer-website.html) (themable tokens)
 - [`assets/logos/`](assets/logos/) - wordmark and symbol in SVG and PNG, light and dark variants, banner export
-- [`assets/illustrations/`](assets/illustrations/) - sample of the illustration style
+- [`assets/illustrations/`](assets/illustrations/) - the illustration style: feature illustrations, hero icons, login and empty-state graphics
 - [`tokens/`](tokens/) - color tokens as JSON and CSS custom properties
-- [`examples/hero.html`](examples/hero.html) - a self-contained, working example of the marketing hero pattern and button system
 
 ## Quick reference
 

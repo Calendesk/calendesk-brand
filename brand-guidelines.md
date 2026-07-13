@@ -6,6 +6,17 @@ Calendesk is an appointment booking platform for service businesses: clinics, sa
 
 The short version of the Calendesk look: light, clean, color does the work. White surfaces, pastel tints, saturated brand accents, hairline borders instead of drop shadows, one signature gradient.
 
+## How this kit is organized
+
+This document covers the shared brand: logo, color, typography, imagery, voice. Each product surface then has its own guide and a working HTML example you can open in a browser:
+
+| Surface | Guide | Example |
+|---|---|---|
+| Product page (calendesk.com) | [`guidelines/product-page.md`](guidelines/product-page.md) | [`examples/product-page.html`](examples/product-page.html) |
+| Admin panel | [`guidelines/admin-panel.md`](guidelines/admin-panel.md) | [`examples/admin-panel.html`](examples/admin-panel.html) |
+| Mobile app | [`guidelines/mobile-app.md`](guidelines/mobile-app.md) | [`examples/mobile-app.html`](examples/mobile-app.html) |
+| Customer websites | [`guidelines/customer-websites.md`](guidelines/customer-websites.md) | [`examples/customer-website.html`](examples/customer-website.html) |
+
 ---
 
 ## 1. Logo
@@ -138,7 +149,7 @@ Marketing:
 
 Product UI: flat filled purple `#7F0CCD` buttons, outlined secondary, filled red for destructive actions. Never place two primary buttons side by side.
 
-A live rendering of the button system is in [`examples/hero.html`](examples/hero.html).
+A live rendering of the button system is in [`examples/product-page.html`](examples/product-page.html); per-surface button specs are in the surface guides.
 
 ---
 
@@ -154,13 +165,13 @@ Calendesk marketing heroes are centered, single-column, and image-free, sitting 
 
 Subpage heroes swap the eyebrow for a 3rem flat SVG icon above the headline. Product screenshots never sit inside the hero; they appear in later sections on teal-to-periwinkle gradient panels.
 
-A working copy of this pattern is in [`examples/hero.html`](examples/hero.html).
+A working copy of this pattern is in [`examples/product-page.html`](examples/product-page.html), with the full spec in [`guidelines/product-page.md`](guidelines/product-page.md).
 
 ---
 
 ## 7. Imagery and illustration
 
-- Flat, friendly line-art SVG illustrations with subtle 3D and isometric UI elements. Never photorealism, never stock photos. Sample: [`assets/illustrations/illustration-sample.svg`](assets/illustrations/illustration-sample.svg).
+- Flat, friendly line-art SVG illustrations with subtle 3D and isometric UI elements. Never photorealism, never stock photos. Reference set in [`assets/illustrations/`](assets/illustrations/): feature illustrations (scheduling, payments, communication, analytics, CRM, invoicing, passes, recurring bookings, video meetings), subpage hero icons in [`assets/illustrations/hero-icons/`](assets/illustrations/hero-icons/), the login illustration, and the empty-state graphic.
 - Illustration palette: purple `#7F0CCD`, deep purple `#484EC3`, teal `#0B99B8`, light teal `#8ED8EA`, soft peach `#FFB496`, light blue `#D8EFFF`, pink `#FFB0B0`, lavender `#D6AEF2`, cyan `#7BD1F2`.
 - Real product UI beats generic art: prefer actual screenshots in ads and landing sections.
 - Motion: subtle and sparse. Default transitions around 0.3s ease-in-out; one attention-drawing animated moment per view at most.

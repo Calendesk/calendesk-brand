@@ -49,5 +49,20 @@
     "done": { "text": "#3B6BE7", "background": "#E0F4FF" },
     "blocked": { "text": "#D688E2", "background": "#F4E3FF" }
   },
-  "illustration": ["#7F0CCD", "#484EC3", "#0B99B8", "#8ED8EA", "#FFB496", "#D8EFFF", "#FFB0B0", "#D6AEF2", "#7BD1F2"]
+  "illustration": ["#7F0CCD", "#484EC3", "#0B99B8", "#8ED8EA", "#FFB496", "#D8EFFF", "#FFB0B0", "#D6AEF2", "#7BD1F2"],
+  "customerWebsitePresets": {
+    "$description": "The 12 starting palettes tenants choose from (primary, bg, text, bg2, text2). Preset 1 is the default.",
+    "1": ["#1687A7", "#FFFFFF", "#184C5C", "#D3E0EA", "#184C5C"],
+    "2": ["#00ADB5", "#FFFFFF", "#222831", "#EEEEEE", "#222831"],
+    "3": ["#B68973", "#FFFFFF", "#1E212D", "#FAF3E0", "#1E212D"],
+    "4": ["#D72323", "#FFFFFF", "#35393F", "#EEEEEE", "#35393F"],
+    "5": ["#FB743E", "#FFFFFF", "#383E56", "#E4F5EE", "#383E56"],
+    "6": ["#CF4647", "#F5D061", "#2A363B", "#2A363B", "#F5D061"],
+    "7": ["#62768F", "#FFFFFF", "#41444B", "#F6F4E6", "#41444B"],
+    "8": ["#CF1B1B", "#FFFFFF", "#423144", "#FFEBE0", "#900D0D"],
+    "9": ["#006A71", "#FFFFFF", "#006A71", "#FFFFDD", "#006A71"],
+    "10": ["#415F9D", "#FFFFFF", "#233B6E", "#EFF0F4", "#233B6E"],
+    "11": ["#837ACF", "#FFFFFF", "#655E8A", "#FFF3E2", "#655E8A"],
+    "12": ["#FC3A52", "#FFFFFF", "#0E2431", "#F9B248", "#0E2431"]
+  }
 }

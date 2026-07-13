@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calendesk hero pattern - working example</title>
+<title>Calendesk product page - working example</title>
 <style>
   :root{
     --ink:#24244f; --muted:#545479; --border:#dde3f4;
@@ -46,11 +46,21 @@
   .rating{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-size:.8rem;color:var(--muted)}
   .rating .stars{color:var(--gold);font-size:1.05rem;letter-spacing:2px}
 
-  /* status chips: pastel background + deep same-hue text */
-  .section{max-width:48rem;margin:0 auto;padding:3rem 5%;border-top:1px solid var(--border)}
+  .section{max-width:64rem;margin:0 auto;padding:3rem 5%;border-top:1px solid var(--border)}
   .section h2{font-size:1.5rem;font-weight:700;margin:0 0 1rem}
   .chips{display:flex;flex-wrap:wrap;gap:10px}
   .chip{border-radius:16px;padding:5px 14px;font-size:.85rem;font-weight:500}
+
+  /* feature block on a soft wash, with flat illustrations */
+  .wash{background:radial-gradient(circle at 0 0,#f2e7fa,#fff)}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2rem;margin-top:1.5rem}
+  .feature{text-align:center}
+  .feature img{height:72px}
+  .feature p{font-weight:500;margin:.75rem 0 0}
+
+  /* screenshot panel: gradient instead of device frame or shadow */
+  .panel{border-radius:16px;background:linear-gradient(144deg,#00a5b6,#c5b8fa 30%);padding:3rem;display:grid;place-items:center;min-height:280px}
+  .panel .fake-shot{background:#fff;border-radius:8px;width:min(480px,100%);padding:1.25rem;color:var(--muted);font-size:.85rem}
 </style>
 </head>
 <body>
@@ -68,6 +78,21 @@
       <a class="button button-long cta-pulse" href="https://calendesk.com">Start for free</a>
       <div class="rating"><span class="stars">★★★★★</span><span>4.8/5 on Capterra</span></div>
     </div>
+  </section>
+
+  <section class="section wash">
+    <h2>Feature grid with flat illustrations, on a soft wash</h2>
+    <div class="features">
+      <div class="feature"><img src="../assets/illustrations/schedule.svg" alt=""><p>Scheduling</p></div>
+      <div class="feature"><img src="../assets/illustrations/payments.svg" alt=""><p>Payments</p></div>
+      <div class="feature"><img src="../assets/illustrations/communication.svg" alt=""><p>Notifications</p></div>
+      <div class="feature"><img src="../assets/illustrations/video-meetings.svg" alt=""><p>Video meetings</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Screenshots float on gradient panels</h2>
+    <div class="panel"><div class="fake-shot">Product screenshot goes here. No device frame, no drop shadow; the teal-to-periwinkle gradient does the lifting.</div></div>
   </section>
 
   <section class="section">

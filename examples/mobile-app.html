@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendesk mobile app - working example</title>
+<style>
+  :root{
+    --primary:#9F4FDD; --primary-container:#F4E3FF; --secondary:#4FBBD6;
+    --toolbar:#333741; --text:#2A2A2A; --muted:#5F5F5F; --outline:#E2E2E2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9e9ef;display:grid;place-items:center;min-height:100vh;padding:24px;
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text)}
+
+  /* phone frame */
+  .phone{width:390px;max-width:100%;background:#fff;border-radius:32px;border:1px solid #d0d0da;overflow:hidden;box-shadow:0 12px 40px rgba(42,42,42,.12);position:relative}
+  .screen{display:flex;flex-direction:column;min-height:760px}
+
+  /* dark app bar with centered title and pill date selector */
+  .appbar{background:var(--toolbar);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px}
+  .appbar .menu{font-size:1.2rem}
+  .appbar .pill{flex:1;display:flex;justify-content:center}
+  .appbar .pill span{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:24px;padding:6px 18px;font-size:.9rem;font-weight:500}
+  .appbar .avatar{width:32px;height:32px;border-radius:50%;background:var(--primary);display:grid;place-items:center;font-size:.8rem;font-weight:600}
+
+  .content{flex:1;padding:16px}
+  .section-label{font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:#F5F5F5;margin:0 -16px;padding:8px 16px}
+
+  /* event tiles: pastel background + deep text, 12px radius */
+  .tile{border-radius:12px;padding:12px 14px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;font-size:.9rem;font-weight:500}
+  .tile small{display:block;font-weight:400;opacity:.85}
+  .chip{border-radius:8px;padding:3px 10px;font-size:.72rem;font-weight:500}
+
+  /* card */
+  .card{background:#fff;border-radius:16px;box-shadow:0 1px 6px rgba(0,0,0,.1);padding:16px;margin:14px 0}
+  .card h2{font-size:1rem;font-weight:600;margin:0 0 10px}
+
+  /* buttons: 12px radius, 48px tall */
+  .btn{width:100%;height:48px;border-radius:12px;border:none;font:600 1rem Inter,system-ui,sans-serif;cursor:pointer;margin-top:10px}
+  .btn-filled{background:var(--primary);color:#fff}
+  .btn-outlined{background:#fff;color:var(--primary);border:1.5px solid var(--primary)}
+
+  /* outlined input */
+  .input{border:1px solid var(--outline);border-radius:12px;padding:14px;font-size:.95rem;color:var(--muted)}
+
+  /* FAB: 16px radius, primary */
+  .fab{position:absolute;right:20px;bottom:20px;width:56px;height:56px;border-radius:16px;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 4px 14px rgba(159,79,221,.4)}
+</style>
+</head>
+<body>
+  <div class="phone">
+    <div class="screen">
+      <div class="appbar">
+        <span class="menu">☰</span>
+        <div class="pill"><span>July 14, 2026 ▾</span></div>
+        <div class="avatar">MK</div>
+      </div>
+      <div class="content">
+        <p class="section-label">Today</p>
+        <div class="tile" style="background:#E8F8E8;color:#2C670F">
+          <span>Anna K. <small>Consultation · 10:00 - 10:50</small></span>
+          <span class="chip" style="background:#fff;color:#4ADB4A">Approved</span>
+        </div>
+        <div class="tile" style="background:#FFDDB3;color:#8B5000">
+          <span>Marek W. <small>Follow-up · 11:30 - 12:00</small></span>
+          <span class="chip" style="background:#fff;color:#8B5000">Awaiting</span>
+        </div>
+        <div class="tile" style="background:#F4E3FF;color:#8A4FA8">
+          <span>Blocked time <small>Lunch · 13:00 - 14:00</small></span>
+          <span class="chip" style="background:#fff;color:#D688E2">Blocked</span>
+        </div>
+        <div class="tile" style="background:#FFEBEB;color:#B33A3A">
+          <span>Julia N. <small>First visit · 15:00 - 16:00</small></span>
+          <span class="chip" style="background:#fff;color:#E85A5A">Cancelled</span>
+        </div>
+
+        <div class="card">
+          <h2>New booking</h2>
+          <div class="input">Client name</div>
+          <button class="btn btn-filled">Save booking</button>
+          <button class="btn btn-outlined">Cancel</button>
+        </div>
+      </div>
+    </div>
+    <div class="fab">+</div>
+  </div>
+</body>
+</html>
